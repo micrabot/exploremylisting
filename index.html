@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Explore My Listing | Real Estate Media for Photos, 3D Tours & Floor Plans</title>
+  <meta name="description" content="Explore My Listing by RealtyPix360 gives real estate buyers more than photos: HDR photography, Zillow 3D Home tours, CubiCasa floor plans, property reports, virtual staging and shareable property websites." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="author" content="RealtyPix360" />
+  <meta name="theme-color" content="#0b1220" />
+
+  <!-- Canonical URL: update this if your GitHub Pages or custom domain URL is different. -->
+  <link rel="canonical" href="https://exploremylisting.com/" />
+
+  <!-- Social sharing metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:site_name" content="Explore My Listing by RealtyPix360" />
+  <meta property="og:title" content="Explore My Listing | Photos, 3D Tours, Floor Plans & Property Websites" />
+  <meta property="og:description" content="Don’t just view the listing. Explore it. A 3D-first real estate media system built for buyer engagement." />
+  <meta property="og:url" content="https://exploremylisting.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Explore My Listing by RealtyPix360" />
+  <meta name="twitter:description" content="Photos, Zillow 3D Home tours, CubiCasa floor plans, property reports and listing media hubs for serious real estate marketing." />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://exploremylisting.com/#website",
+        "url": "https://exploremylisting.com/",
+        "name": "Explore My Listing",
+        "publisher": { "@id": "https://www.realtypix360.com/#business" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://exploremylisting.com/#webpage",
+        "url": "https://exploremylisting.com/",
+        "name": "Explore My Listing by RealtyPix360",
+        "description": "A 3D-first real estate listing media page for HDR photos, Zillow 3D Home tours, CubiCasa floor plans, property reports, virtual staging and property websites.",
+        "isPartOf": { "@id": "https://exploremylisting.com/#website" },
+        "about": { "@id": "https://exploremylisting.com/#service" }
+      },
+      {
+        "@type": ["LocalBusiness", "ProfessionalService"],
+        "@id": "https://www.realtypix360.com/#business",
+        "name": "RealtyPix360",
+        "alternateName": "Explore My Listing by RealtyPix360",
+        "url": "https://www.realtypix360.com/",
+        "areaServed": [
+          { "@type": "AdministrativeArea", "name": "Buffalo, NY" },
+          { "@type": "AdministrativeArea", "name": "Niagara County, NY" },
+          { "@type": "AdministrativeArea", "name": "Erie County, NY" },
+          { "@type": "AdministrativeArea", "name": "Western New York" }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://exploremylisting.com/#service",
+        "name": "3D-first real estate listing media",
+        "serviceType": "Real estate photography, Zillow 3D Home tours, CubiCasa floor plans, property reports, virtual staging and property websites",
+        "provider": { "@id": "https://www.realtypix360.com/#business" },
+        "areaServed": ["Buffalo, NY", "Niagara County, NY", "Erie County, NY", "Western New York"],
+        "offers": {
+          "@type": "Offer",
+          "url": "https://realtypix360.aryeo.com/order-forms/7e7392c6-8065-445a-9758-16cc1ba317cb",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #08111f;
+      --bg-2: #0e1a2e;
+      --panel: rgba(16, 28, 48, 0.86);
+      --panel-solid: #101c30;
+      --panel-2: #14243e;
+      --text: #f7fbff;
+      --muted: #b9c6d8;
+      --line: rgba(255, 255, 255, 0.14);
+      --accent: #47d5ff;
+      --accent-2: #9af779;
+      --gold: #ffd166;
+      --danger: #ff7d7d;
+      --shadow: 0 22px 70px rgba(0, 0, 0, 0.34);
+      --radius: 24px;
+      --max: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(71, 213, 255, 0.22), transparent 34rem),
+        radial-gradient(circle at 80% 4%, rgba(154, 247, 121, 0.13), transparent 30rem),
+        linear-gradient(180deg, var(--bg), #07101c 60%, #050a12);
+      color: var(--text);
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img, svg { max-width: 100%; display: block; }
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 8px;
+      background: #fff;
+      color: #07101c;
+      padding: 10px 14px;
+      border-radius: 10px;
+      z-index: 999;
+      font-weight: 900;
+    }
+    .skip-link:focus { left: 12px; }
+
+    .wrap { width: min(var(--max), calc(100% - 36px)); margin: 0 auto; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(18px);
+      background: rgba(8, 17, 31, 0.78);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      height: 74px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 220px;
+    }
+
+    .logo-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #06101d;
+      display: grid;
+      place-items: center;
+      font-weight: 1000;
+      letter-spacing: -0.08em;
+      box-shadow: 0 14px 38px rgba(71, 213, 255, 0.24);
+    }
+
+    .brand strong { display: block; font-size: 16px; line-height: 1.1; }
+    .brand span { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      padding: 9px 12px;
+      border-radius: 999px;
+      color: var(--muted);
+      font-weight: 750;
+      font-size: 14px;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.08);
+      outline: none;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text);
+      font-weight: 900;
+      box-shadow: none;
+      transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      transform: translateY(-1px);
+      background: rgba(255, 255, 255, 0.13);
+      border-color: rgba(255, 255, 255, 0.25);
+      outline: none;
+    }
+
+    .btn.primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #06101d;
+      border-color: transparent;
+      box-shadow: 0 18px 44px rgba(71, 213, 255, 0.2);
+    }
+
+    .hero { padding: 82px 0 54px; }
+    .grid-hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.02fr) minmax(380px, 0.98fr);
+      gap: 42px;
+      align-items: center;
+    }
+
+    .eyebrow,
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.06);
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow span { color: var(--accent-2); }
+
+    h1, h2, h3 { margin: 0; line-height: 1.04; letter-spacing: -0.04em; }
+    h1 {
+      margin-top: 18px;
+      font-size: clamp(46px, 7vw, 88px);
+      max-width: 820px;
+    }
+    h2 { font-size: clamp(30px, 4vw, 52px); }
+    h3 { font-size: 22px; letter-spacing: -0.025em; }
+    p { margin: 0; color: var(--muted); }
+    .lead { font-size: clamp(18px, 2.2vw, 22px); max-width: 760px; margin-top: 20px; }
+    .hero-cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+    .trust { margin-top: 16px; font-size: 14px; color: #d5e3f5; }
+
+    .mockup {
+      border: 1px solid var(--line);
+      border-radius: calc(var(--radius) + 8px);
+      background: linear-gradient(180deg, rgba(255,255,255,0.10), rgba(255,255,255,0.05));
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .mockup::before {
+      content: "";
+      position: absolute;
+      inset: -2px;
+      background: radial-gradient(circle at 34% 0%, rgba(71, 213, 255, 0.22), transparent 38%), radial-gradient(circle at 100% 20%, rgba(154, 247, 121, 0.14), transparent 32%);
+      pointer-events: none;
+    }
+
+    .browser-bar {
+      height: 46px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 0 16px;
+      border-bottom: 1px solid var(--line);
+      background: rgba(0, 0, 0, 0.14);
+      position: relative;
+      z-index: 1;
+    }
+    .dot { width: 11px; height: 11px; border-radius: 999px; background: rgba(255,255,255,0.28); }
+
+    .showcase {
+      min-height: 470px;
+      display: grid;
+      grid-template-columns: 1fr 0.72fr;
+      gap: 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .showcase-visual {
+      position: relative;
+      min-height: 470px;
+      background:
+        linear-gradient(135deg, rgba(10,30,55,0.10), rgba(0,0,0,0.32)),
+        radial-gradient(circle at 15% 28%, rgba(255,255,255,0.35), transparent 8rem),
+        linear-gradient(160deg, #2a5c85, #173452 42%, #0b1726 42% 100%);
+      overflow: hidden;
+    }
+
+    .house-graphic {
+      position: absolute;
+      inset: 44px 34px 34px;
+      border-radius: 24px;
+      border: 1px solid rgba(255,255,255,0.18);
+      background:
+        linear-gradient(180deg, rgba(255,255,255,0.10), rgba(255,255,255,0.02)),
+        linear-gradient(145deg, #e9eef5 0 16%, #aeb8c6 16% 18%, #7b8797 18% 20%, #dce3ec 20% 56%, #22344d 56% 57%, #9eb17b 57% 100%);
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.08), 0 22px 60px rgba(0,0,0,0.34);
+      overflow: hidden;
+    }
+
+    .house-graphic::before {
+      content: "";
+      position: absolute;
+      left: 11%;
+      right: 11%;
+      top: 20%;
+      height: 22%;
+      background: linear-gradient(135deg, #4c2a20 0 50%, #6a3829 50% 100%);
+      clip-path: polygon(0 100%, 50% 0, 100% 100%);
+      filter: drop-shadow(0 12px 12px rgba(0,0,0,0.18));
+    }
+
+    .house-graphic::after {
+      content: "";
+      position: absolute;
+      left: 18%;
+      right: 18%;
+      top: 38%;
+      bottom: 20%;
+      background:
+        linear-gradient(90deg, transparent 0 12%, #79d7ff 12% 25%, transparent 25% 38%, #79d7ff 38% 51%, transparent 51% 63%, #79d7ff 63% 76%, transparent 76% 100%),
+        linear-gradient(#f0f3f7, #ccd4de);
+      border: 4px solid rgba(80,94,112,0.55);
+      border-radius: 8px;
+    }
+
+    .tour-overlay {
+      position: absolute;
+      left: 22px;
+      right: 22px;
+      bottom: 22px;
+      padding: 18px;
+      border-radius: 20px;
+      background: rgba(7, 14, 25, 0.76);
+      border: 1px solid rgba(255,255,255,0.15);
+      backdrop-filter: blur(14px);
+    }
+    .tour-overlay strong { display: block; font-size: 22px; letter-spacing: -0.02em; }
+    .tour-overlay p { margin-top: 6px; font-size: 14px; }
+
+    .showcase-side {
+      padding: 22px;
+      background: rgba(8, 17, 31, 0.78);
+      border-left: 1px solid var(--line);
+    }
+
+    .tab-list { display: grid; gap: 10px; }
+    .tab-button {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-align: left;
+      cursor: pointer;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255,255,255,0.06);
+      color: var(--text);
+      padding: 14px 15px;
+      font: inherit;
+      font-weight: 900;
+    }
+    .tab-button span { color: var(--muted); font-weight: 700; font-size: 13px; display:block; margin-top:2px; }
+    .tab-button[aria-selected="true"] {
+      border-color: rgba(71,213,255,0.55);
+      background: rgba(71,213,255,0.13);
+      box-shadow: inset 0 0 0 1px rgba(71,213,255,0.12);
+    }
+
+    section { padding: 58px 0; }
+    .section-head { max-width: 820px; margin-bottom: 24px; }
+    .section-head .lead { font-size: 18px; }
+    .section-head h2 { margin-top: 14px; }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .stat,
+    .card,
+    .deliverable,
+    .step {
+      border: 1px solid var(--line);
+      background: var(--panel);
+      border-radius: var(--radius);
+      box-shadow: 0 12px 44px rgba(0,0,0,0.15);
+    }
+
+    .stat { padding: 18px; }
+    .stat strong { display:block; font-size: clamp(28px, 4vw, 44px); letter-spacing: -0.055em; line-height: 1; }
+    .stat span { display:block; color: var(--muted); margin-top: 8px; font-weight: 700; }
+
+    .split {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .card { padding: 26px; }
+    .card h2, .card h3 { margin-top: 12px; }
+    .card p { margin-top: 14px; }
+    .highlight {
+      background: linear-gradient(180deg, rgba(71,213,255,0.13), rgba(154,247,121,0.07)), var(--panel);
+      border-color: rgba(71,213,255,0.28);
+    }
+
+    .comparison { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 740px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--panel);
+    }
+    th, td { padding: 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { color: var(--text); background: rgba(255,255,255,0.07); font-size: 14px; text-transform: uppercase; letter-spacing: 0.06em; }
+    td { color: var(--muted); }
+    td strong, .good { color: var(--accent-2); }
+    tr:last-child td { border-bottom: 0; }
+
+    .deliverables {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .deliverable {
+      padding: 18px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+    .check {
+      flex: 0 0 28px;
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      background: rgba(154,247,121,0.15);
+      color: var(--accent-2);
+      display: grid;
+      place-items: center;
+      font-weight: 1000;
+      border: 1px solid rgba(154,247,121,0.28);
+    }
+    .deliverable strong { display:block; }
+    .deliverable small { color: var(--muted); display:block; margin-top: 3px; }
+
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .step { padding: 20px; background: rgba(255,255,255,0.06); }
+    .step-number {
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      display:grid;
+      place-items:center;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #06101d;
+      font-weight: 1000;
+      margin-bottom: 12px;
+    }
+
+    .quote {
+      font-size: clamp(24px, 3vw, 38px);
+      line-height: 1.14;
+      letter-spacing: -0.04em;
+      color: var(--text);
+      font-weight: 950;
+    }
+
+    .cta {
+      padding: 42px;
+      border-radius: calc(var(--radius) + 12px);
+      border: 1px solid rgba(71,213,255,0.25);
+      background:
+        radial-gradient(circle at top right, rgba(154,247,121,0.14), transparent 24rem),
+        linear-gradient(135deg, rgba(71,213,255,0.14), rgba(255,255,255,0.06)),
+        var(--panel-solid);
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 22px;
+      align-items: center;
+    }
+
+    footer {
+      padding: 34px 0 46px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      background: rgba(0,0,0,0.14);
+    }
+    .footer-row { display:flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+    .footer-row a { color: var(--text); font-weight: 800; }
+
+    @media (max-width: 980px) {
+      .grid-hero, .split, .cta { grid-template-columns: 1fr; }
+      .grid-hero { gap: 26px; }
+      .showcase { grid-template-columns: 1fr; }
+      .showcase-side { border-left: 0; border-top: 1px solid var(--line); }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      .deliverables { grid-template-columns: repeat(2, 1fr); }
+      .steps { grid-template-columns: 1fr; }
+      .nav-links a:not(.btn) { display:none; }
+    }
+
+    @media (max-width: 640px) {
+      .wrap { width: min(var(--max), calc(100% - 26px)); }
+      .nav { height: auto; min-height: 70px; padding: 12px 0; }
+      .brand { min-width: 0; }
+      .brand span { display:none; }
+      .hero { padding: 54px 0 34px; }
+      .stats, .deliverables { grid-template-columns: 1fr; }
+      .showcase-visual { min-height: 380px; }
+      .showcase { min-height: auto; }
+      .hero-cta .btn, .cta .btn { width: 100%; }
+      .cta { padding: 24px; }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header>
+    <div class="wrap nav" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Explore My Listing home">
+        <div class="logo-mark" aria-hidden="true">EML</div>
+        <div>
+          <strong>Explore My Listing</strong>
+          <span>by RealtyPix360</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Main menu">
+        <a href="#why">Why it works</a>
+        <a href="#deliverables">What’s included</a>
+        <a href="#how">How it works</a>
+        <a class="btn primary" href="https://realtypix360.aryeo.com/order-forms/7e7392c6-8065-445a-9758-16cc1ba317cb" target="_blank" rel="noopener">Book Online</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div id="top"></div>
+
+    <section class="hero">
+      <div class="wrap grid-hero">
+        <div>
+          <div class="eyebrow"><span>●</span> Photos • Floor Plans • Zillow 3D Home • Property Sites</div>
+          <h1>Don’t just view the listing. Explore it.</h1>
+          <p class="lead">A 3D-first real estate media package that gives buyers more than pretty pictures — it gives them layout, flow, room relationships, dimensions, remote access and confidence before they ever schedule a showing.</p>
+          <p class="lead" style="font-size:18px;margin-top:14px;"><strong style="color:var(--text);">Not just photos. Multiple buyer engagement points from one clean listing media hub.</strong></p>
+          <div class="hero-cta">
+            <a class="btn primary" href="https://realtypix360.aryeo.com/order-forms/7e7392c6-8065-445a-9758-16cc1ba317cb" target="_blank" rel="noopener">Book Online at RealtyPix360.com</a>
+            <a class="btn" href="#deliverables">See What’s Included</a>
+          </div>
+          <p class="trust">Built for serious listing engagement on Zillow, Redfin and Realtor.com — with direct online ordering.</p>
+        </div>
+
+        <div class="mockup" aria-label="Listing media hub demonstration">
+          <div class="browser-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+          <div class="showcase">
+            <div class="showcase-visual" aria-live="polite">
+              <div class="house-graphic" role="img" aria-label="Stylized real estate listing photo"></div>
+              <div class="tour-overlay">
+                <strong id="showcaseTitle">Walk the home remotely</strong>
+                <p id="showcaseText">Photos catch attention. 3D tours and floor plans help buyers understand.</p>
+              </div>
+            </div>
+            <aside class="showcase-side" aria-label="Media tabs">
+              <div class="tab-list" role="tablist" aria-label="Explore listing media options">
+                <button class="tab-button" type="button" role="tab" aria-selected="true" data-title="Walk the home remotely" data-text="Zillow 3D Home gives buyers a self-directed walkthrough that keeps them engaged longer than passive content.">
+                  Zillow 3D Home <span>Remote walkthrough</span>
+                </button>
+                <button class="tab-button" type="button" role="tab" aria-selected="false" data-title="Understand the layout" data-text="CubiCasa floor plans show flow, room relationships and usable space so buyers can make better decisions.">
+                  CubiCasa Floor Plans <span>Layout + room flow</span>
+                </button>
+                <button class="tab-button" type="button" role="tab" aria-selected="false" data-title="See the property clearly" data-text="Clean HDR photography creates the essential first impression and helps your listing stop the scroll.">
+                  HDR Photos <span>Bright, clean, professional</span>
+                </button>
+                <button class="tab-button" type="button" role="tab" aria-selected="false" data-title="One clean media hub" data-text="Property websites combine photos, tours, floor plans, reports, maps and agent contact into one shareable experience.">
+                  Property Website <span>Everything in one place</span>
+                </button>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Listing engagement metrics">
+      <div class="wrap stats">
+        <div class="stat"><strong>3D</strong><span>Self-directed exploration instead of passive scrolling.</span></div>
+        <div class="stat"><strong>Floor Plans</strong><span>Layout, room flow and usable space made obvious.</span></div>
+        <div class="stat"><strong>Reports</strong><span>Room-by-room measurements and property details.</span></div>
+        <div class="stat"><strong>1 Hub</strong><span>Photos, tours, floor plans and links in one place.</span></div>
+      </div>
+    </section>
+
+    <section id="why">
+      <div class="wrap split">
+        <div class="card highlight">
+          <div class="kicker">The problem</div>
+          <h2>Buyers want more than pretty pictures.</h2>
+          <p>Photos are necessary, but they are only the beginning. Buyers want to understand the house before they drive across town: the layout, the room relationships, the flow, the dimensions and whether it is worth seeing in person.</p>
+          <p><strong style="color:var(--text);">Explore My Listing turns a listing into a digital showing experience.</strong></p>
+        </div>
+        <div class="card">
+          <div class="kicker">The solution</div>
+          <h2>Numerous points of engagement.</h2>
+          <p>Instead of relying on one layer of media, your listing gets a full ecosystem: visual attention, layout understanding, room measurements, remote walkthroughs, branded sharing, MLS-friendly links and optional promotional video.</p>
+          <p><strong style="color:var(--accent-2);">Photos show it. Video teases it. 3D lets them explore it.</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="media-comparison-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">Media strategy</div>
+          <h2 id="media-comparison-title">Every media type has a job.</h2>
+          <p class="lead">The strongest listing strategy is not one asset. It is the right combination of assets working together.</p>
+        </div>
+        <div class="comparison">
+          <table>
+            <thead>
+              <tr>
+                <th>Media Type</th>
+                <th>Best Job</th>
+                <th>Engagement Depth</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>HDR photography</strong></td>
+                <td>Shows the property beautifully and stops the scroll.</td>
+                <td>Essential first impression.</td>
+              </tr>
+              <tr>
+                <td><strong>Zillow 3D Home tour</strong></td>
+                <td>Lets buyers walk the listing remotely and control the experience.</td>
+                <td class="good">High-intent, self-directed engagement.</td>
+              </tr>
+              <tr>
+                <td><strong>CubiCasa floor plan + report</strong></td>
+                <td>Shows layout, room sizes, room flow and usable space.</td>
+                <td class="good">Decision-making engagement.</td>
+              </tr>
+              <tr>
+                <td><strong>Property website</strong></td>
+                <td>Collects every media asset into one clean shareable hub.</td>
+                <td class="good">Multiple engagement paths from one link.</td>
+              </tr>
+              <tr>
+                <td><strong>Teaser video / reel</strong></td>
+                <td>Creates attention, mood and social reach.</td>
+                <td>Good for awareness; weaker for layout and buyer qualification.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="deliverables">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">What’s included</div>
+          <h2>One listing. Multiple ways for buyers to connect.</h2>
+          <p class="lead">A full listing media package designed to help buyers explore, understand and act with confidence.</p>
+        </div>
+        <div class="deliverables">
+          <div class="deliverable"><span class="check">✓</span><div><strong>High-quality HDR photos</strong><small>Clean, bright, professional listing images.</small></div></div>
+          <div class="deliverable"><span class="check">✓</span><div><strong>Zillow 3D Home tour</strong><small>A Zillow-native walkthrough experience.</small></div></div>
+          <div class="deliverable"><span class="check">✓</span><div><strong>CubiCasa floor plans</strong><small>All floors, clean layouts and room flow.</small></div></div>
+          <div class="deliverable"><span class="check">✓</span><div><strong>Room-by-room property report</strong><small>Measurements and useful listing details.</small></div></div>
+          <div class="deliverable"><span class="check">✓</span><div><strong>Interactive tour options</strong><small>Zillow tour, CubiCasa interactive tour, or Matterport when appropriate.</small></div></div>
+          <div class="deliverable"><span class="check">✓</span><div><strong>Branded & unbranded property sites</strong><small>MLS-friendly and agent-branded links.</small></div></div>
+          <div class="deliverable"><span class="check">✓</span><div><strong>Virtual staging available</strong><small>Great for empty rooms; disclose staged images where required.</small></div></div>
+          <div class="deliverable"><span class="check">✓</span><div><strong>Optional video / teaser reels</strong><small>Use video as a promotional layer, not the whole strategy.</small></div></div>
+          <div class="deliverable"><span class="check">✓</span><div><strong>Optimized for major portals</strong><small>Built for Zillow, Redfin and Realtor.com exposure.</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">How it works</div>
+          <h2>Simple for agents. Powerful for buyers.</h2>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="step-number">1</div>
+            <h3>Book online</h3>
+            <p>Select your listing media package through RealtyPix360’s online order form.</p>
+          </div>
+          <div class="step">
+            <div class="step-number">2</div>
+            <h3>We capture the property</h3>
+            <p>Photos, 3D tour, floor plans and listing details are captured with a 3D-first workflow.</p>
+          </div>
+          <div class="step">
+            <div class="step-number">3</div>
+            <h3>You get a media hub</h3>
+            <p>Photos, floor plans, tours, reports and property-site links are delivered for easy sharing and MLS use.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Recommended seller message">
+      <div class="wrap split">
+        <div class="card highlight">
+          <div class="kicker">Agent value</div>
+          <h2>Win the listing before you sell the listing.</h2>
+          <p>When sellers compare agents, your marketing package matters. High-quality photos, virtual tours and interactive floor plans show sellers that you are not doing the bare minimum — you are giving the property a serious digital presentation.</p>
+        </div>
+        <div class="card">
+          <div class="kicker">Recommended message</div>
+          <p class="quote">“We don’t just put your home online. We give buyers multiple ways to explore it.”</p>
+          <p>Professional photos, floor plans, 3D tours, property reports and a full property website create a stronger story than simply saying, “I hired a photographer.”</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap cta">
+        <div>
+          <div class="kicker">Ready to list smarter?</div>
+          <h2 style="margin-top:14px;">Give buyers the content they actually want.</h2>
+          <p class="lead" style="font-size:18px;">Book listing photos, Zillow 3D Home, CubiCasa floor plans, property reports, virtual staging and more through RealtyPix360.</p>
+        </div>
+        <div>
+          <a class="btn primary" href="https://realtypix360.aryeo.com/order-forms/7e7392c6-8065-445a-9758-16cc1ba317cb" target="_blank" rel="noopener">Book Online</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <div>
+        <strong style="color:var(--text);">Explore My Listing</strong><br />
+        <span>Powered by RealtyPix360 — Buffalo & Western New York real estate media.</span>
+      </div>
+      <div>
+        <a href="https://www.realtypix360.com/" target="_blank" rel="noopener">realtypix360.com</a> · <a href="https://realtypix360.aryeo.com/order-forms/7e7392c6-8065-445a-9758-16cc1ba317cb" target="_blank" rel="noopener">Book Online</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const tabButtons = document.querySelectorAll('.tab-button');
+    const title = document.getElementById('showcaseTitle');
+    const text = document.getElementById('showcaseText');
+
+    tabButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        tabButtons.forEach((item) => item.setAttribute('aria-selected', 'false'));
+        button.setAttribute('aria-selected', 'true');
+        title.textContent = button.dataset.title;
+        text.textContent = button.dataset.text;
+      });
+    });
+  </script>
+</body>
+</html>
